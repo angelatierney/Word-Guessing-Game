@@ -1,0 +1,48 @@
+#programmer: Angela Tierney
+#course: CS151.01, Dr. Kenyon
+#due date: 4/5/2023
+#problem statement: you will be creating a program to aid players in guessing their words. Your program will have four different analyses it can do on the words provided in a file of all five letter English words.
+#data in: title of file, vowels/word location-guesses
+#data out: file/vowel/location
+#credits: notes in class
+#input file: 5letterwords.txt
+
+Steps
+1. function: intro (no parameters)
+-welcome user
+-tell user purpose of the program
+- ask for file name
+
+2. function: file_letter (no parameters)
+-Read in the file of all five letter English words and store them in a list.
+- Randomly select a word from the list
+-display it to the user as a hint.
+-returns the list
+
+3. function: location (no parameters)
+- Ask the user to guess location
+- error if not a 5 letter word
+- return guess
+
+4. function: vowels(no parameters)
+- ask user the vowel
+- error check: if it is a vowel
+- return the list of words
+
+
+5. function: open_close(list of answers)
+-ask for file name
+- write answers to file
+- close file with error handling
+
+6. function: close_file(file_handler)
+- close file with error handling
+
+7. main()
+-call intro function
+-call file_letter
+-display choices
+-call inputs
+-call outputs
+-if user quits- call close_file
+- thank user
